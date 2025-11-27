@@ -12,16 +12,21 @@ function App() {
     setCounter(counter - 1);
   }
 
+  const reset = () => {
+    setCounter(0);
+  }
+
   return (
     <div className='counter-app'>
       Counter: {counter}
 
-       <div className='buttons'>
+      <div className='buttons'>
         <button className='btn inc' onClick={add}>Increament</button>
         <button className='btn dec' onClick={substract}>Decreament</button>
-       </div>
+        <button className='btn res' onClick={reset}>Reset</button>
+      </div>
     </div>
-   
+
   )
 }
 

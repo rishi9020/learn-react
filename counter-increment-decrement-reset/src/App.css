@@ -6,11 +6,15 @@
 }
 
 .inc {
-  background-color: #4caf50; /* green */
+  background-color: #73ee77; /* green */
 }
 
 .dec {
   background-color: #f44336; /* red */
+}
+
+.res {
+  background-color: #a59ff3; /* red */
 }
 
 .btn:hover {
